@@ -9,12 +9,10 @@ db.sqlite3
 db.sqlite3-journal
 *.log
 local_settings.py
-.env
 .venv
 env/
 ENV/
 .idea/
-.vscode/
 *.swp
 *.swo
 *~
@@ -24,3 +22,5 @@ media/
 *.pkl
 *.h5
 *.model
+config.bat
+node_modules
